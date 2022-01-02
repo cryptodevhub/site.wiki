@@ -56,7 +56,7 @@
 - https://twitter.com/pencilflip/status/1451949960065335302
 - https://twitter.com/officer_cia/status/1454733277143650304?s=20
 - https://paulx.dev/blog/2021/01/14/programming-on-solana-an-introduction/
-- https://dev.to/dabit3/the-complete-guide-to-full-stack-solana-development-with-react-anchor-rust-and-phantom-3291 (duplicate ?!)
+- https://dev.to/dabit3/the-complete-guide-to-full-stack-solana-development-with-react-anchor-rust-and-phantom-3291
 - https://cryptosociety.notion.site/WEB3-STARTER-PACK-5a922714348e4a7cbaa45b2f0a8861bd
 - https://mobile.twitter.com/eeyernlee/status/1476784810970398720
 - https://github.com/Anish-Agnihotri/merkle-airdrop-starter
