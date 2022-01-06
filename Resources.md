@@ -63,3 +63,6 @@
 - https://thedailyape.notion.site/thedailyape/The-Daily-Ape-c96c0b6727c0433a962e897ef43efb7e
 - https://www.youtube.com/channel/UCB67PxhB5LAWEbI4etQS7aw/playlists
 - https://github.com/jpantunes/awesome-cryptoeconomics
+- https://www.w3bs3c.com
+- https://mobile.twitter.com/dabit3/status/1477463655491031045
+- https://mobile.twitter.com/bernardchancl/status/1476938922412412953
