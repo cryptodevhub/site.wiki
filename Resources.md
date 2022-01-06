@@ -61,3 +61,5 @@
 - https://mobile.twitter.com/eeyernlee/status/1476784810970398720
 - https://github.com/Anish-Agnihotri/merkle-airdrop-starter
 - https://thedailyape.notion.site/thedailyape/The-Daily-Ape-c96c0b6727c0433a962e897ef43efb7e
+- https://www.youtube.com/channel/UCB67PxhB5LAWEbI4etQS7aw/playlists
+- https://github.com/jpantunes/awesome-cryptoeconomics
