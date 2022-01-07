@@ -66,3 +66,6 @@
 - https://www.w3bs3c.com
 - https://mobile.twitter.com/dabit3/status/1477463655491031045
 - https://mobile.twitter.com/bernardchancl/status/1476938922412412953
+- https://twitter.com/hey_bernie/status/1479120463385272320
+- https://mirror.xyz/lstephanian.eth/kB9Jz_5joqbY0ePO8rU1NNDKhiqvzU6OWyYsbSA-Kcc
+- https://twitter.com/eeyernlee/status/1476784810970398720
