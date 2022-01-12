@@ -71,3 +71,4 @@
 - https://twitter.com/eeyernlee/status/1476784810970398720
 - https://wagmi-xyz.vercel.app
   - https://github.com/tmm/wagmi
+- https://based.builders/⚙+Based+Web3+Studies
