@@ -75,3 +75,4 @@
 - https://speedrunethereum.com
 - https://www.youtube.com/playlist?app=desktop&list=PLilwLeBwGuK7Z2dXft_pmLZ675fuPgkA0
 - https://cryptostats.community
+- https://blog.warengonzaga.com/7-awesome-free-websites-to-learn-web3
