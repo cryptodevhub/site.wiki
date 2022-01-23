@@ -72,3 +72,6 @@
 - https://wagmi-xyz.vercel.app
   - https://github.com/tmm/wagmi
 - https://based.builders/⚙+Based+Web3+Studies
+- https://speedrunethereum.com
+- https://www.youtube.com/playlist?app=desktop&list=PLilwLeBwGuK7Z2dXft_pmLZ675fuPgkA0
+- https://cryptostats.community
