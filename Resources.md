@@ -77,3 +77,6 @@
 - https://cryptostats.community
 - https://blog.warengonzaga.com/7-awesome-free-websites-to-learn-web3
 - https://github.com/dethcrypto/eth-sdk
+- https://www.notion.so/Building-an-EVM-from-scratch-part-1-c28ebb4200c94f6fb75948a5feffc686
+- https://twitter.com/_supercycled/status/1486045431687696393
+- https://github.com/m1guelpf/lil-web3
