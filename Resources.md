@@ -81,3 +81,10 @@
 - https://twitter.com/_supercycled/status/1486045431687696393
 - https://github.com/m1guelpf/lil-web3
 - https://github.com/a16z/zkp-merkle-airdrop-contracts
+- https://github.com/l-henri/solidity-101
+- https://github.com/l-henri/erc20-101
+- https://github.com/l-henri/erc721-101
+- https://github.com/l-henri/erc20-102
+- https://github.com/l-henri/amm-101
+- https://github.com/l-henri/lending-101
+- https://github.com/l-henri/signatures-101
