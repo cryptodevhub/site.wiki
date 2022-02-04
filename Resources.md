@@ -88,3 +88,4 @@
 - https://github.com/l-henri/amm-101
 - https://github.com/l-henri/lending-101
 - https://github.com/l-henri/signatures-101
+- https://github.com/sirhashalot/SCV-List
