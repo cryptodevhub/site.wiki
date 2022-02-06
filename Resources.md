@@ -89,3 +89,7 @@
 - https://github.com/l-henri/lending-101
 - https://github.com/l-henri/signatures-101
 - https://github.com/sirhashalot/SCV-List
+- https://workshop.neodyme.io/index.html
+- https://academy.stakedao.org
+- https://vitto.cc/web3-and-solidity-smart-contracts-development-roadmap/
+- https://www.okx.com/academy/en/
