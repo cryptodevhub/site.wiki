@@ -93,3 +93,4 @@
 - https://academy.stakedao.org
 - https://vitto.cc/web3-and-solidity-smart-contracts-development-roadmap/
 - https://www.okx.com/academy/en/
+- https://www.youtube.com/playlist?list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA
