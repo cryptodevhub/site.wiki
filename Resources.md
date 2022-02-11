@@ -104,3 +104,6 @@
 - https://medium.com/scrappy-squirrels/tutorial-building-a-web3-frontend-with-react-e0a87ea3bad
 - https://medium.com/scrappy-squirrels/deploying-a-dapp-to-mainnet-81b8282957ac
 - https://medium.com/scrappy-squirrels/tutorial-creating-nft-whitelists-7d6233f6d359
+- https://antoncoding.github.io/eth-tx-decoder/
+- https://ethtx.info
+- https://twitter.com/SolidityGithub
