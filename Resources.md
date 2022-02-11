@@ -94,3 +94,13 @@
 - https://vitto.cc/web3-and-solidity-smart-contracts-development-roadmap/
 - https://www.okx.com/academy/en/
 - https://www.youtube.com/playlist?list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA
+- https://dev.to/dabit3/the-complete-guide-to-full-stack-web3-development-4g74
+  - https://github.com/dabit3/full-stack-web3
+- https://medium.com/scrappy-squirrels/tutorial-create-generative-nft-art-with-rarities-8ee6ce843133
+- https://medium.com/scrappy-squirrels/tutorial-nft-metadata-ipfs-and-pinata-9ab1948669a3
+- https://medium.com/scrappy-squirrels/tutorial-writing-an-nft-collectible-smart-contract-9c7e235e96da
+- https://medium.com/scrappy-squirrels/estimating-smart-contract-costs-f65acf818c26
+- https://medium.com/scrappy-squirrels/tutorial-developing-for-polygon-and-sidechains-66bef9ec80ef
+- https://medium.com/scrappy-squirrels/tutorial-building-a-web3-frontend-with-react-e0a87ea3bad
+- https://medium.com/scrappy-squirrels/deploying-a-dapp-to-mainnet-81b8282957ac
+- https://medium.com/scrappy-squirrels/tutorial-creating-nft-whitelists-7d6233f6d359
