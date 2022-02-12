@@ -107,3 +107,7 @@
 - https://antoncoding.github.io/eth-tx-decoder/
 - https://ethtx.info
 - https://twitter.com/SolidityGithub
+- https://github.com/marketplace/actions/slither-action
+- https://github.com/jamesbachini/Tokenomics-Boilerplate
+- https://github.com/ethereum-boilerplate
+  - https://github.com/ethereum-boilerplate/ethereum-boilerplate
