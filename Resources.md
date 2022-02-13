@@ -121,3 +121,4 @@
   - https://tokenomicsdao.com
   - https://fstrauf.substack.com
   - https://every.to/almanack/tokenomics-101
+- https://cryptoadventure.com
