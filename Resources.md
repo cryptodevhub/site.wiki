@@ -111,3 +111,13 @@
 - https://github.com/jamesbachini/Tokenomics-Boilerplate
 - https://github.com/ethereum-boilerplate
   - https://github.com/ethereum-boilerplate/ethereum-boilerplate
+- https://app.banklessacademy.com
+- https://future.a16z.com/nft-canon/
+- Tokenomics
+  - https://thedailyape.notion.site/Tokenomics-458683e63ab34f4b8a0ed442946883d8
+  - https://github.com/jpantunes/awesome-cryptoeconomics
+  - https://www.newsletter.economicsdesign.com
+  - https://medium.com/fantomfoundation/fantom-archive-notes-on-token-economics-f0009e5ec74a
+  - https://tokenomicsdao.com
+  - https://fstrauf.substack.com
+  - https://every.to/almanack/tokenomics-101
