@@ -122,3 +122,5 @@
   - https://fstrauf.substack.com
   - https://every.to/almanack/tokenomics-101
 - https://cryptoadventure.com
+- https://autonolas.medium.com/getting-into-web3-a-guide-for-developers-f77ebc97f8a
+- https://web3.career
