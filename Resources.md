@@ -126,3 +126,6 @@
 - https://autonolas.medium.com/getting-into-web3-a-guide-for-developers-f77ebc97f8a
 - https://web3.career
 - https://twitter.com/AndreCronjeTech/status/1493497381526159360
+- https://twitter.com/officer_cia/status/1491830302922133505
+- https://www.evm.codes (duplicate?!)
+- https://www.youtube.com/watch?v=RxL_1AfV7N4
