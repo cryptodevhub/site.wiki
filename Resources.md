@@ -129,3 +129,6 @@
 - https://twitter.com/officer_cia/status/1491830302922133505
 - https://www.evm.codes (duplicate?!)
 - https://www.youtube.com/watch?v=RxL_1AfV7N4
+- https://github.com/ciaranmcveigh5/ethernaut-x-foundry
+- https://github.com/gakonst/foundry-rust-template
+- https://github.com/pbshgthm/blacksmith
