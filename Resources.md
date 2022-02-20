@@ -132,3 +132,7 @@
 - https://github.com/ciaranmcveigh5/ethernaut-x-foundry
 - https://github.com/gakonst/foundry-rust-template
 - https://github.com/pbshgthm/blacksmith
+- https://academy.polygon.technology/module-1-getting-started/join-the-polygon-academy
+  - https://github.com/Polygon-Academy/starter-kits
+- http://openquest.xyz
+- https://mobile.twitter.com/andrecronjetech/status/1493497381526159360?s=21
