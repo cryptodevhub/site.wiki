@@ -139,3 +139,4 @@
 - https://jeancvllr.medium.com
 - https://kay-is.github.io/web3-from-zero/
 - https://hackerlink.io
+- https://thirdweb.com
