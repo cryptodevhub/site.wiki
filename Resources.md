@@ -136,3 +136,6 @@
   - https://github.com/Polygon-Academy/starter-kits
 - http://openquest.xyz
 - https://mobile.twitter.com/andrecronjetech/status/1493497381526159360?s=21
+- https://jeancvllr.medium.com
+- https://kay-is.github.io/web3-from-zero/
+- https://hackerlink.io
