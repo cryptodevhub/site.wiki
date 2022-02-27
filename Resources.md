@@ -141,3 +141,4 @@
 - https://hackerlink.io
 - https://thirdweb.com
 - https://github.com/bryanhpchiang/protocol-reading-list
+- https://github.com/tradingstrategy-ai/eth-hentai
