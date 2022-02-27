@@ -140,3 +140,4 @@
 - https://kay-is.github.io/web3-from-zero/
 - https://hackerlink.io
 - https://thirdweb.com
+- https://github.com/bryanhpchiang/protocol-reading-list
