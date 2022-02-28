@@ -142,3 +142,4 @@
 - https://thirdweb.com
 - https://github.com/bryanhpchiang/protocol-reading-list
 - https://github.com/tradingstrategy-ai/eth-hentai
+- https://chain.link/bootcamp
