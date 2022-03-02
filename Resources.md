@@ -143,3 +143,4 @@
 - https://github.com/bryanhpchiang/protocol-reading-list
 - https://github.com/tradingstrategy-ai/eth-hentai
 - https://chain.link/bootcamp
+- https://dev.to/dabit3/building-scalable-full-stack-apps-on-ethereum-with-polygon-2cfb
