@@ -144,3 +144,6 @@
 - https://github.com/tradingstrategy-ai/eth-hentai
 - https://chain.link/bootcamp
 - https://dev.to/dabit3/building-scalable-full-stack-apps-on-ethereum-with-polygon-2cfb
+- https://lu.ma/p/3nHEa7k5DABpzE6/The-Solana-Programming-Model
+- https://mobile.twitter.com/zemariamacedo/status/1498668883611471882?s=21
+- https://mobile.twitter.com/patrickalphac/status/1499051931527958540?s=21
