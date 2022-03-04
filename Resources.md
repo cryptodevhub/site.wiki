@@ -147,3 +147,6 @@
 - https://lu.ma/p/3nHEa7k5DABpzE6/The-Solana-Programming-Model
 - https://mobile.twitter.com/zemariamacedo/status/1498668883611471882?s=21
 - https://mobile.twitter.com/patrickalphac/status/1499051931527958540?s=21
+- https://0xviking.hashnode.dev/ultimate-roadmap-for-web3-developers-from-zero-to-master
+- https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy?s=r
+- https://github.com/arddluma/awesome-list-rpc-nodes-providers
