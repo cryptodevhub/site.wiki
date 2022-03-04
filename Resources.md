@@ -150,3 +150,4 @@
 - https://0xviking.hashnode.dev/ultimate-roadmap-for-web3-developers-from-zero-to-master
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy?s=r
 - https://github.com/arddluma/awesome-list-rpc-nodes-providers
+- https://tokenomicsdao.substack.com/
