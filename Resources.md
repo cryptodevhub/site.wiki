@@ -151,3 +151,4 @@
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy?s=r
 - https://github.com/arddluma/awesome-list-rpc-nodes-providers
 - https://tokenomicsdao.substack.com/
+- https://github.com/crisgarner/awesome-foundry
