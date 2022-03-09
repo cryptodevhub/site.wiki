@@ -149,6 +149,14 @@
 - https://mobile.twitter.com/patrickalphac/status/1499051931527958540?s=21
 - https://0xviking.hashnode.dev/ultimate-roadmap-for-web3-developers-from-zero-to-master
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy?s=r
+- https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy-d6b?s=r
 - https://github.com/arddluma/awesome-list-rpc-nodes-providers
 - https://tokenomicsdao.substack.com/
 - https://github.com/crisgarner/awesome-foundry
+- https://github.com/tarrencev/starknet-scaffold
+- https://ath.mirror.xyz/lcZzeBcfpmfQlIHqUBmNAmv5EeVfNBGmr-S7mkWcuyo
+- https://github.com/dcbuild3r/blockchain-development-guide
+- https://github.com/morphean-sec/Solidity-DevSecOps-Standard
+- https://onbjerg.github.io/foundry-book/
+- https://mobile.twitter.com/timurguvenkaya/status/1475843655567089676?s=21
+- https://github.com/primitivefinance/primitive-dodoc
