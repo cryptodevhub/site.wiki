@@ -160,3 +160,4 @@
 - https://onbjerg.github.io/foundry-book/
 - https://mobile.twitter.com/timurguvenkaya/status/1475843655567089676?s=21
 - https://github.com/primitivefinance/primitive-dodoc
+- https://mobile.twitter.com/fuuurma/status/1501642951402967040?s=21
