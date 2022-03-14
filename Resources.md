@@ -162,3 +162,6 @@
 - https://github.com/primitivefinance/primitive-dodoc
 - https://mobile.twitter.com/fuuurma/status/1501642951402967040?s=21
 - https://github.com/smartcontractkit/foundry-starter-kit
+- https://github.com/smartcontracts/eth2-book
+- https://github.com/odyslam/ethsig-rs
+- https://www.devpill.me
