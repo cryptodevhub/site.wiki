@@ -165,3 +165,5 @@
 - https://github.com/smartcontracts/eth2-book
 - https://github.com/odyslam/ethsig-rs
 - https://www.devpill.me
+- https://mobile.twitter.com/francescociull4/status/1503243517673582592?s=21
+- https://github.com/ApeWorX/ape
