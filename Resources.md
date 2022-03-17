@@ -167,3 +167,6 @@
 - https://www.devpill.me
 - https://mobile.twitter.com/francescociull4/status/1503243517673582592?s=21
 - https://github.com/ApeWorX/ape
+- https://fe-lang.org
+- https://glass.xyz/v/zsadHIYLeEtkiJMWcAXA84lDQKhSPvf6_mK3z4l-_2U=
+- https://github.com/OffcierCia/Crypto-OpSec-SelfGuard-RoadMap (duplicate?!)
