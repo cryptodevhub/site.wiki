@@ -174,3 +174,4 @@
 - https://m1guelpf.blog/d0gBiaUn48Odg8G2rhs3xLIjaL8MfrWReFkjg8TmDoM
 - https://consensys.net/developers/ultimate-hackathon-survival-guide
 - https://twitter.com/sovereignsignal/status/1503801602041282564
+- https://twitter.com/oliverjumpertz/status/1502616928619220999
