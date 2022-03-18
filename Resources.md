@@ -170,3 +170,7 @@
 - https://fe-lang.org
 - https://glass.xyz/v/zsadHIYLeEtkiJMWcAXA84lDQKhSPvf6_mK3z4l-_2U=
 - https://github.com/OffcierCia/Crypto-OpSec-SelfGuard-RoadMap (duplicate?!)
+- https://www.alexdphan.com/research/library-of-web3
+- https://m1guelpf.blog/d0gBiaUn48Odg8G2rhs3xLIjaL8MfrWReFkjg8TmDoM
+- https://consensys.net/developers/ultimate-hackathon-survival-guide
+- https://twitter.com/sovereignsignal/status/1503801602041282564
