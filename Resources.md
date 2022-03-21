@@ -176,3 +176,4 @@
 - https://twitter.com/sovereignsignal/status/1503801602041282564
 - https://twitter.com/oliverjumpertz/status/1502616928619220999
 - https://mobile.twitter.com/vittostack/status/1504852936073035783?s=21
+- https://mobile.twitter.com/param_eth/status/1505483846489604096?s=21
