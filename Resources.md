@@ -178,3 +178,5 @@
 - https://mobile.twitter.com/vittostack/status/1504852936073035783?s=21
 - https://mobile.twitter.com/param_eth/status/1505483846489604096?s=21
 - https://github.com/primitivefinance/primitive-dodoc
+- https://mirror.xyz/jjperezaguinaga.eth/Nt6oojn6WcnmDzV97CL1XFGXkNkyWekAGaCEO5SYpXE
+- https://telegra.ph/Solidity-Cheatsheets-Pack-03-20
