@@ -180,3 +180,4 @@
 - https://github.com/primitivefinance/primitive-dodoc
 - https://mirror.xyz/jjperezaguinaga.eth/Nt6oojn6WcnmDzV97CL1XFGXkNkyWekAGaCEO5SYpXE
 - https://telegra.ph/Solidity-Cheatsheets-Pack-03-20
+- https://mobile.twitter.com/yansh_/status/1506539752526594058?s=21
