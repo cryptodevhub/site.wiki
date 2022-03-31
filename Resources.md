@@ -150,6 +150,7 @@
 - https://0xviking.hashnode.dev/ultimate-roadmap-for-web3-developers-from-zero-to-master
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy?s=r
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy-d6b?s=r
+- https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy-3ea?s=r
 - https://github.com/arddluma/awesome-list-rpc-nodes-providers
 - https://tokenomicsdao.substack.com/
 - https://github.com/crisgarner/awesome-foundry
@@ -181,3 +182,6 @@
 - https://mirror.xyz/jjperezaguinaga.eth/Nt6oojn6WcnmDzV97CL1XFGXkNkyWekAGaCEO5SYpXE
 - https://telegra.ph/Solidity-Cheatsheets-Pack-03-20
 - https://mobile.twitter.com/yansh_/status/1506539752526594058?s=21
+- https://mobile.twitter.com/0xsanny/status/1508868586890223626?s=21&t=kCwWNwCXHJZxx8l7Z0EhUQ
+- https://github.com/cleanunicorn/ethereum-smartcontract-template
+- https://github.com/FrancescoXX/100-days-of-Web3
