@@ -185,3 +185,4 @@
 - https://mobile.twitter.com/0xsanny/status/1508868586890223626?s=21&t=kCwWNwCXHJZxx8l7Z0EhUQ
 - https://github.com/cleanunicorn/ethereum-smartcontract-template
 - https://github.com/FrancescoXX/100-days-of-Web3
+- https://bowtiedisland.com/vyper-for-beginners-toolkit/
