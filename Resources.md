@@ -186,3 +186,5 @@
 - https://github.com/cleanunicorn/ethereum-smartcontract-template
 - https://github.com/FrancescoXX/100-days-of-Web3
 - https://bowtiedisland.com/vyper-for-beginners-toolkit/
+- https://github.com/WilfredTA/formal-methods-curriculum/
+- https://airtable.com/shrkgUGmZoQKML98w/tblx1ZHuo4glJq9Ct
