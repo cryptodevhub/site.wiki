@@ -190,3 +190,8 @@
 - https://airtable.com/shrkgUGmZoQKML98w/tblx1ZHuo4glJq9Ct
 - https://github.com/brockelmore/solvm
 - https://github.com/anish-agnihotri/gaterepo
+- https://github.com/Aniket-Engg/solidity-school
+- https://github.com/willitscale/learning-solidity
+- https://github.com/JumpCrypto/crypto-reading-list
+- https://github.com/patrickd-/solidity-fuzzing-boilerplate
+- https://book.anchor-lang.com/prerequisites/intro_to_solana.html
