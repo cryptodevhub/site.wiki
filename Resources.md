@@ -195,3 +195,4 @@
 - https://github.com/JumpCrypto/crypto-reading-list
 - https://github.com/patrickd-/solidity-fuzzing-boilerplate
 - https://book.anchor-lang.com/prerequisites/intro_to_solana.html
+- https://github.com/instadapp/infinite-proxy
