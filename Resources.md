@@ -196,3 +196,6 @@
 - https://github.com/patrickd-/solidity-fuzzing-boilerplate
 - https://book.anchor-lang.com/prerequisites/intro_to_solana.html
 - https://github.com/instadapp/infinite-proxy
+- https://medium.com/borderless-capital/introduction-to-tokenomics-c7af75c09bfe
+- https://noxx3xxon.notion.site/noxx3xxon/The-EVM-Handbook-bb38e175cc404111a391907c4975426d
+- https://a16z.com/2022/04/23/web3-security-crypto-hack-attack-lessons/
