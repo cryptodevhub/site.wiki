@@ -200,3 +200,5 @@
 - https://noxx3xxon.notion.site/noxx3xxon/The-EVM-Handbook-bb38e175cc404111a391907c4975426d
 - https://a16z.com/2022/04/23/web3-security-crypto-hack-attack-lessons/
 - https://palm-cause-2bd.notion.site/Default-A-Design-Pattern-for-Better-Protocol-Development-7f8ace6d263c4303b108dc5f8c3055b1
+- https://www.pointer.gg
+- https://naderdabit.notion.site/Nader-s-web3-Learning-Resources-for-Developers-a200ed2ef21c4d578dc158df2b882c63
