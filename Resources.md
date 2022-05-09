@@ -205,3 +205,5 @@
 - https://naderdabit.notion.site/Nader-s-web3-Learning-Resources-for-Developers-a200ed2ef21c4d578dc158df2b882c63
 - https://github.com/thirdweb-dev/python-sdk
 - https://github.com/rainbow-me/rainbowkit
+- https://mobile.twitter.com/startupyworld/status/1522569462129516546?s=21
+- https://sig.eth.samczsun.com
