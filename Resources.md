@@ -207,3 +207,4 @@
 - https://github.com/rainbow-me/rainbowkit
 - https://mobile.twitter.com/startupyworld/status/1522569462129516546?s=21
 - https://sig.eth.samczsun.com
+- https://emerickmary.notion.site/emerickmary/450d4d5220ac4d438f91fcb871acd31e?v=8ba6b8d5277a4aaa83944a22e2339123
