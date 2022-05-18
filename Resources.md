@@ -152,6 +152,7 @@
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy-d6b?s=r
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy-3ea?s=r
 - https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy-5a5?s=r
+- https://noxx.substack.com/p/evm-deep-dives-the-path-to-shadowy-a5f?s=r
 - https://github.com/arddluma/awesome-list-rpc-nodes-providers
 - https://tokenomicsdao.substack.com/
 - https://github.com/crisgarner/awesome-foundry
@@ -210,3 +211,7 @@
 - https://emerickmary.notion.site/emerickmary/450d4d5220ac4d438f91fcb871acd31e?v=8ba6b8d5277a4aaa83944a22e2339123
 - https://soldev.app
 - https://github.com/dabit3/perma
+- https://github.com/nascentxyz/simple-security-toolkit (duplicate?!)
+- https://tranqui.xyz/posts/100-days-of-code
+- https://karmacoma.notion.site/Building-an-EVM-from-scratch-part-1-c28ebb4200c94f6fb75948a5feffc686
+- https://karmacoma.notion.site/Building-an-EVM-from-scratch-part-2-branching-instructions-d864da164256426a9a1a0f7cc475c840
