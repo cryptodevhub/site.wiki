@@ -215,3 +215,9 @@
 - https://tranqui.xyz/posts/100-days-of-code
 - https://karmacoma.notion.site/Building-an-EVM-from-scratch-part-1-c28ebb4200c94f6fb75948a5feffc686
 - https://karmacoma.notion.site/Building-an-EVM-from-scratch-part-2-branching-instructions-d864da164256426a9a1a0f7cc475c840
+- https://github.com/bkrem/awesome-solidity
+- https://www.defiwars.xyz
+- https://faucetlink.to
+- https://github.com/pcaversaccio/xdeployer
+- https://github.com/chainfeeds/RSSAggregatorforWeb3
+- https://github.com/andrewhong5297/web3-data-practice
