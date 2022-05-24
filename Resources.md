@@ -221,3 +221,4 @@
 - https://github.com/pcaversaccio/xdeployer
 - https://github.com/chainfeeds/RSSAggregatorforWeb3
 - https://github.com/andrewhong5297/web3-data-practice
+- https://www.youtube.com/playlist?list=PLUBKxx7QjtVnU3hkPc8GF1Jh4DE7cf4n1
