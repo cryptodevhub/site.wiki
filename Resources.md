@@ -222,3 +222,8 @@
 - https://github.com/chainfeeds/RSSAggregatorforWeb3
 - https://github.com/andrewhong5297/web3-data-practice
 - https://www.youtube.com/playlist?list=PLUBKxx7QjtVnU3hkPc8GF1Jh4DE7cf4n1
+- https://solana.com/news/solana-scaffold-part-1-wallet-adapter
+- https://www.youtube.com/watch?v=gyMwXuJrbJQ
+- https://github.com/chalex-eth/From-solidity-course-to-vyper-py
+- https://book.getfoundry.sh/index.html (duplicate?!)
+- https://github.com/Saw-mon-and-Natalie/forge-etk-template
