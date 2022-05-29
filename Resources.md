@@ -231,4 +231,4 @@
 - https://github.com/tintinweb/smart-contract-sanctuary
 - https://github.com/thallo-io/ethers-js-cheatsheet
 - https://github.com/m1guelpf/dapp-starter
-- https://cryptocurrencyclass.github.io (duplicate ?!)
+- https://cryptocurrencyclass.github.io (duplicate?!)
