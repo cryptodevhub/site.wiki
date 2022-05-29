@@ -224,6 +224,11 @@
 - https://www.youtube.com/playlist?list=PLUBKxx7QjtVnU3hkPc8GF1Jh4DE7cf4n1
 - https://solana.com/news/solana-scaffold-part-1-wallet-adapter
 - https://www.youtube.com/watch?v=gyMwXuJrbJQ
+- https://github.com/smartcontractkit/full-blockchain-solidity-course-js
 - https://github.com/chalex-eth/From-solidity-course-to-vyper-py
 - https://book.getfoundry.sh/index.html (duplicate?!)
 - https://github.com/Saw-mon-and-Natalie/forge-etk-template
+- https://github.com/tintinweb/smart-contract-sanctuary
+- https://github.com/thallo-io/ethers-js-cheatsheet
+- https://github.com/m1guelpf/dapp-starter
+- https://cryptocurrencyclass.github.io (duplicate ?!)
