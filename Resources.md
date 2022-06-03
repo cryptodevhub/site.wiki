@@ -233,3 +233,4 @@
 - https://github.com/m1guelpf/dapp-starter
 - https://cryptocurrencyclass.github.io (duplicate?!)
 - https://adibas03.github.io/online-ethereum-abi-encoder-decoder
+- https://karmacoma.notion.site/Building-an-EVM-from-scratch-series-90ee3c827b314e0599e705a1152eecf9
