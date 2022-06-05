@@ -234,3 +234,11 @@
 - https://cryptocurrencyclass.github.io (duplicate?!)
 - https://adibas03.github.io/online-ethereum-abi-encoder-decoder
 - https://karmacoma.notion.site/Building-an-EVM-from-scratch-series-90ee3c827b314e0599e705a1152eecf9
+- https://github.com/mark3labs/lens-starter
+- https://blog.chainsafe.io/how-to-become-a-web3-developer-8849ab20b686
+- https://members.delphidigital.io/reports/the-hitchhikers-guide-to-ethereum/
+- https://mobile.twitter.com/starknet_intern/status/1532633193228034054
+- https://academy.apeworx.io
+- https://www.vyperexamples.com
+- https://app.guavatech.io
+- https://bpf.wtf
