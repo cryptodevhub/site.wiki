@@ -242,3 +242,4 @@
 - https://www.vyperexamples.com
 - https://app.guavatech.io
 - https://bpf.wtf
+- https://www.youtube.com/watch?v=LcxOdWWL8xs
