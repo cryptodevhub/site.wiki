@@ -245,3 +245,5 @@
 - https://www.youtube.com/watch?v=LcxOdWWL8xs
 - https://mobile.twitter.com/starknet_intern/status/1533357866702077953
 - https://zkrepl.dev
+- https://ntkris.xyz/a-curated-reading-list-for-web3
+- https://a16zcrypto.com/smart-contract-security-checklist-web3-development/
