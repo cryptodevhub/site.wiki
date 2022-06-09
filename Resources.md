@@ -247,3 +247,4 @@
 - https://zkrepl.dev
 - https://ntkris.xyz/a-curated-reading-list-for-web3
 - https://a16zcrypto.com/smart-contract-security-checklist-web3-development/
+- https://daos.paradigm.xyz/
