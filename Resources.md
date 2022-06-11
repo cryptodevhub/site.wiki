@@ -252,3 +252,7 @@
 - https://github.com/Anugrahsr/Awesome-web3-Security
 - https://github.com/fei-protocol/checkthechain
 - https://trueblocks.io
+- https://mobile.twitter.com/odin_free/status/1534809276085989376
+- https://github.com/stars/pcaversaccio/lists/cairo-starknet
+- https://plum-lightning-36c.notion.site/Road-to-ZK-2e85993b316b4c7c831bcdc866005e1b
+- https://vivianblog.hashnode.dev/how-to-create-a-zero-knowledge-dapp-from-zero-to-production
