@@ -256,3 +256,4 @@
 - https://github.com/stars/pcaversaccio/lists/cairo-starknet
 - https://plum-lightning-36c.notion.site/Road-to-ZK-2e85993b316b4c7c831bcdc866005e1b
 - https://vivianblog.hashnode.dev/how-to-create-a-zero-knowledge-dapp-from-zero-to-production
+- https://github.com/holic/web3-scaffold
