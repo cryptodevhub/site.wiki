@@ -259,3 +259,6 @@
 - https://github.com/holic/web3-scaffold
 - https://blog.developerdao.com/how-to-build-your-first-blockchain-on-substrate
 - https://apollojobs.xyz
+- https://github.com/ZeframLou/foundry-docgen
+- https://github.com/ventali/awesome-zk
+- https://github.com/massun-onibakuchi/sol-challenge
