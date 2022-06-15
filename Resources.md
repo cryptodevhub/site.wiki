@@ -262,3 +262,4 @@
 - https://github.com/ZeframLou/foundry-docgen
 - https://github.com/ventali/awesome-zk
 - https://github.com/massun-onibakuchi/sol-challenge
+- https://www.reddit.com/r/ethdev/comments/vc6vd7/job_interview_questions/
