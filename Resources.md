@@ -267,3 +267,4 @@
 - https://sheeki.notion.site/sheeki/El-Crypto-Bibliotheca-8fb521e0f21342d19478676066d097c4
 - https://github.com/strangerstork/starknet-utils
 - https://github.com/blockchain-etl/ethereum-etl
+- https://www.ledger.com/academy
