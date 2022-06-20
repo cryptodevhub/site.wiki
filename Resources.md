@@ -263,3 +263,7 @@
 - https://github.com/ventali/awesome-zk
 - https://github.com/massun-onibakuchi/sol-challenge
 - https://www.reddit.com/r/ethdev/comments/vc6vd7/job_interview_questions/
+- https://www.cairo-lang.org
+- https://sheeki.notion.site/sheeki/El-Crypto-Bibliotheca-8fb521e0f21342d19478676066d097c4
+- https://github.com/strangerstork/starknet-utils
+- https://github.com/blockchain-etl/ethereum-etl
