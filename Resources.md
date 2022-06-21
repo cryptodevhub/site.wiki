@@ -268,3 +268,8 @@
 - https://github.com/strangerstork/starknet-utils
 - https://github.com/blockchain-etl/ethereum-etl
 - https://www.ledger.com/academy
+- https://github.com/gaetbout/starknet-felt-packing
+- https://mobile.twitter.com/starknet_intern/status/1538793790579716096
+- https://github.com/SunWeb3Sec/DeFiHackLabs
+- https://github.com/maxgillett/stark-attestations
+- https://github.com/NethermindEth/warp
