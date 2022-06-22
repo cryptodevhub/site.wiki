@@ -273,3 +273,6 @@
 - https://github.com/SunWeb3Sec/DeFiHackLabs
 - https://github.com/maxgillett/stark-attestations
 - https://github.com/NethermindEth/warp
+- https://huff.sh
+- https://github.com/huff-language/foundry-huff
+- https://github.com/john-light/zkrollups
