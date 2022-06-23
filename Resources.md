@@ -277,3 +277,4 @@
 - https://github.com/huff-language/foundry-huff
 - https://github.com/john-light/zkrollups
 - https://digest.blockmagnates.com/p/top-15-solana-open-source-projects
+- https://dappkit.dev
