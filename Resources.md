@@ -278,3 +278,5 @@
 - https://github.com/john-light/zkrollups
 - https://digest.blockmagnates.com/p/top-15-solana-open-source-projects
 - https://dappkit.dev
+- https://www.youtube.com/watch?v=uelA2U9TbgM
+- https://github.com/noahliechti/web3-interview-preparation
