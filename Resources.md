@@ -281,3 +281,7 @@
 - https://www.youtube.com/watch?v=uelA2U9TbgM
 - https://github.com/noahliechti/web3-interview-preparation
 - https://www.rainbowkit.com
+- https://github.com/beched/abi-decompiler
+- https://github.com/timeless-fi/yield-daddy
+- https://github.com/nicolasgarcia214/damn-vulnerable-defi-foundry
+- https://github.com/dabit3/foundry-cheatsheet
