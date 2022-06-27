@@ -285,3 +285,4 @@
 - https://github.com/timeless-fi/yield-daddy
 - https://github.com/nicolasgarcia214/damn-vulnerable-defi-foundry
 - https://github.com/dabit3/foundry-cheatsheet
+- https://findweb3.com/jobs
