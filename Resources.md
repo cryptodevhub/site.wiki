@@ -286,3 +286,7 @@
 - https://github.com/nicolasgarcia214/damn-vulnerable-defi-foundry
 - https://github.com/dabit3/foundry-cheatsheet
 - https://findweb3.com/jobs
+- https://github.com/a16z/metamorphic-contract-detector
+- https://github.com/vyperlang/titanoboa
+- https://zdk.zora.co
+- https://github.com/coral-xyz/apr-ui
