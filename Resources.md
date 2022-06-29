@@ -292,3 +292,4 @@
 - https://github.com/coral-xyz/apr-ui
 - https://thedefiedge.pallet.com/jobs
 - https://bankless.pallet.com/jobs
+- https://humans.work
