@@ -290,3 +290,5 @@
 - https://github.com/vyperlang/titanoboa
 - https://zdk.zora.co
 - https://github.com/coral-xyz/apr-ui
+- https://thedefiedge.pallet.com/jobs
+- https://bankless.pallet.com/jobs
