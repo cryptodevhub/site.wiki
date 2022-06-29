@@ -293,3 +293,4 @@
 - https://thedefiedge.pallet.com/jobs
 - https://bankless.pallet.com/jobs
 - https://humans.work
+- https://github.com/twf-nikhila/awesome-web3-resources
