@@ -294,3 +294,11 @@
 - https://bankless.pallet.com/jobs
 - https://humans.work
 - https://github.com/twf-nikhila/awesome-web3-resources
+- https://l2fees.info
+- https://l2beat.com
+- https://cryptofees.info
+- https://openorgs.info
+- https://ethburned.info
+- https://money-movers.info
+- https://stakers.info
+- https://ethereumnodes.com
