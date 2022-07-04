@@ -319,3 +319,8 @@
 - https://beta.solpg.io
 - https://solanacookbook.com
 - https://soldev.app
+- https://medium.com/starknet-edu/the-ultimate-starknet-dev-environment-716724aef4a7
+- https://github.com/software-mansion/protostar
+- https://github.com/Shard-Labs/starknet-devnet
+- https://github.com/eqlabs/pathfinder
+- https://github.com/OpenZeppelin/nile
