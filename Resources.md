@@ -324,3 +324,4 @@
 - https://github.com/Shard-Labs/starknet-devnet
 - https://github.com/eqlabs/pathfinder
 - https://github.com/OpenZeppelin/nile
+- https://github.com/kadenzipfel/gas-optimizations
